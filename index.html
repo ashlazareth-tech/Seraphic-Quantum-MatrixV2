@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+      <title>Seraphic Quantum Matrix</title>
+        <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+          <style>
+              @import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@900&family=Uncial+Antiqua&display=swap');
+                  body, html { margin:0; padding:0; height:100%; overflow:hidden; background:#0b0014; font-family:'Uncial Antiqua', cursive; }
+                      #particles-js { position:fixed; width:100%; height:100%; top:0; left:0; z-index:1; opacity:0.4; }
+                          .container { position:relative; z-index:10; height:100vh; display:flex; flex-direction:column; justify-content:space-between; align-items:center; padding:20px 0; }
+                              .title { margin-top:8vh; font-family:'Cinzel Decorative', cursive; font-size:5.5rem; background: linear-gradient(45deg, #ffd700, #ffaa00, #ffd700, #ffea00); -webkit-background-clip: text; background-clip: text; color:transparent; animation: vibrate 4s infinite, glow 2s infinite alternate; letter-spacing: 0.2em; text-shadow: 0 0 30px #ffd70088; }
+                                  @keyframes vibrate { 0%,100%{transform:translate(0,0)} 10%{transform:translate(-2px,2px)} 20%{transform:translate(4px,-3px)} 30%{transform:translate(-3px,4px)} 40%{transform:translate(3px,-2px)} 50%{transform:translate(-4px,3px)} 60%{transform:translate(2px,-4px)} 70%{transform:translate(-3px,2px)} 80%{transform:translate(4px,-2px)} 90%{transform:translate(-2px,3px)} }
+                                      @keyframes glow { from {text-shadow:0 0 20px #ffd700} to {text-shadow:0 0 60px #ffd700, 0 0 100px #ff9500} }
+                                          .banner { margin-top:10vh; background: linear-gradient(90deg, #8a00ff, #5e00ff, #a100ff, #8a00ff); background-size: 400%; padding:20px 60px; border-radius:20px; color:#fff; font-size:2rem; animation: liquid 8s infinite; box-shadow:0 0 40px #a100ff88; text-align:center; }
+                                              @keyframes liquid { 0%{background-position:0%} 100%{background-position:400%} }
+                                                  .sigil { width:180px; height:180px; background:url('https://i.ibb.co/3d9X3gZ/seraphic-sigil-gold-fire.png') center/contain no-repeat; animation: float 6s infinite ease-in-out, spin 30s infinite linear; margin:30px 0; filter: drop-shadow(0 0 40px #ff9500); }
+                                                      @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-20px)} }
+                                                          @keyframes spin { from{transform:rotate(0deg)} to{transform:rotate(360deg)} }
+                                                              .login-box { background:rgba(20,0,40,0.7); padding:40px; border-radius:20px; border:2px solid #ffd70044; box-shadow:0 0 60px #8a00ff44; text-align:center; width:320px; }
+                                                                  input { width:100%; padding:15px; margin:12px 0; background:rgba(0,0,0,0.5); border:2px solid #ffd70000; border-radius:12px; color:#fff; font-size:1.1rem; transition:all 0.4s; }
+                                                                      input:focus { border:2px solid #ffd700; box-shadow:0 0 20px #ffd70088; outline:none; }
+                                                                          button { margin-top:20px; padding:14px 40px; background:linear-gradient(45deg,#8a00ff,#ff00aa); border:none; border-radius:12px; color:white; font-weight:bold; cursor:pointer; box-shadow:0 0 30px #ff00aa88; transition:0.3s; }
+                                                                              button:hover { transform:scale(1.05); }
+                                                                                  .mystical-text { margin:20px 0; font-size:1.4rem; color:#ffd700; text-shadow:0 0 20px #ffd70088; animation:pulse 4s infinite; }
+                                                                                      @keyframes pulse { 0%,100%{opacity:0.8} 50%{opacity:1} }
+                                                                                          .footer { margin-bottom:4vh; text-align:center; color:#ffd70088; font-family:'Uncial Antiqua', cursive; font-size:1.3rem; }
+                                                                                              .butterfly { width:80px; height:80px; background:url('https://i.ibb.co/4pYk7YJ/golden-butterfly.gif') center/contain no-repeat; display:inline-block; animation: flutter 3s infinite; }
+                                                                                                  .gift { width:70px; height:70px; background:url('https://i.ibb.co/6JZQq3Q/sparkling-gift.gif') center/contain no-repeat; display:inline-block; margin:0 20px; }
+                                                                                                      @keyframes flutter { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-15px)} }
+                                                                                                        </style>
+                                                                                                        </head>
+                                                                                                        <body>
+                                                                                                          <div id="particles-js"></div>
+                                                                                                            <div class="container">
+                                                                                                                <h1 class="title">Seraphic Quantum Matrix</h1>
+                                                                                                                    <div class="banner">Experience Seraphic OS Celestial V1</div>
+                                                                                                                        <div class="sigil"></div>
+                                                                                                                            <div class="login-box">
+                                                                                                                                  <div class="mystical-text">Only the Awakened Enter</div>
+                                                                                                                                        <input type="text" placeholder="Username" />
+                                                                                                                                              <input type="password" placeholder="Password" />
+                                                                                                                                                    <button onclick="enterPortal()">Enter the Celestial Realm</button>
+                                                                                                                                                          <br/><br/>
+                                                                                                                                                                <button onclick="window.location.href='https://buy.stripe.com/your-link-here'" style="background:#ff00aa;">Unlock Pro Portal – $33</button>
+                                                                                                                                                                    </div>
+                                                                                                                                                                        <div class="footer">
+                                                                                                                                                                              <div class="butterfly"></div>
+                                                                                                                                                                                    <div class="gift"></div>
+                                                                                                                                                                                          <div>Free Digital Gifts</div>
+                                                                                                                                                                                              </div>
+                                                                                                                                                                                                </div>
+
+                                                                                                                                                                                                  <script>
+                                                                                                                                                                                                      particlesJS("particles-js", {"particles":{"number":{"value":60},"color":{"value":"#5e00ff"},"shape":{"type":"circle"},"opacity":{"value":0.5,"random":true},"size":{"value":3,"random":true},"line_linked":{"enable":true,"distance":150,"color":"#8a00ff","opacity":0.3,"width":1},"move":{"enable":true,"speed":1.5,"direction":"none","random":false,"straight":false,"out_mode":"out"}},"interactivity":{"detect_on":"canvas","events":{"onhover":{"enable":true,"mode":"repulse"},"resize":true}});
+                                                                                                                                                                                                          function enterPortal() { alert("The veil parts… Welcome, Awakened One."); }
+                                                                                                                                                                                                            </script>
+                                                                                                                                                                                                            </body>
+                                                                                                                                                                                                            </html>
